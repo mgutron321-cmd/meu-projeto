@@ -1,0 +1,36 @@
+{
+  "meta": { "source": "mock", "generatedAt": "2025-09-11T12:00:00Z" },
+  "response": [
+    {
+      "fixture": {
+        "id": 100001,
+        "date": "2025-09-11T19:00:00Z",
+        "venue": { "name": "Neo Química Arena", "city": "São Paulo" },
+        "status": { "short": "NS", "elapsed": null }
+      },
+      "league": { "id": 71, "name": "Brasileirão", "season": 2025, "round": "Rodada 20" },
+      "teams": {
+        "home": { "id": 131, "name": "Corinthians", "logo": "https://media-ssl.api-football.com/teams/131.png", "winner": null },
+        "away": { "id": 121, "name": "Palmeiras",  "logo": "https://media-ssl.api-football.com/teams/121.png", "winner": null }
+      },
+      "goals": { "home": null, "away": null },
+      "odds": { "home": 2.60, "draw": 3.00, "away": 2.70 }
+    },
+    {
+      "fixture": {
+        "id": 100002,
+        "date": "2025-09-11T21:30:00Z",
+        "venue": { "name": "Maracanã", "city": "Rio de Janeiro" },
+        "status": { "short": "NS", "elapsed": null }
+      },
+      "league": { "id": 71, "name": "Brasileirão", "season": 2025, "round": "Rodada 20" },
+      "teams": {
+        "home": { "id": 126, "name": "Flamengo", "logo": "https://media-ssl.api-football.com/teams/126.png", "winner": null },
+        "away": { "id": 120, "name": "Fluminense", "logo": "https://media-ssl.api-football.com/teams/120.png", "winner": null }
+      },
+      "goals": { "home": null, "away": null },
+      "odds": { "home": 1.95, "draw": 3.20, "away": 3.60 }
+    }
+  ]
+}
+
